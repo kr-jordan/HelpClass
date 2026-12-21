@@ -1,0 +1,14 @@
+__pycache__/
+*.sqlite3*
+
+.venv/
+acessos/
+Alunos/
+config.js
+
+endereco.txt
+.env*
+*.db
+*.zip
+*.log
+*.pyc
