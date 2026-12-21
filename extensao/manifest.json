@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "HelpClass • Ajuda em aula",
+  "version": "0.5.1",
+  "description": "Ajuda em aula pela rede do laboratório.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [],
+  "background": {
+    "service_worker": "ponte.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://portaldoaluno.microlins.com.br/home",
+        "https://portaldoaluno.microlins.com.br/home/*",
+        "https://portaldoaluno.microlins.com.br/home?*"
+      ],
+      "js": [
+        "botao.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
