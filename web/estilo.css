@@ -1,0 +1,81 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f4;color:#163c36;font:16px/1.5 "Segoe UI",sans-serif}
+button,select{font:inherit;color:inherit;cursor:pointer;border:0;background:transparent}
+button,a,select{touch-action:manipulation}
+button:disabled{cursor:wait;opacity:.6}
+a{font-weight:600;font-size:14px;color:#166352;text-underline-offset:4px}
+header{background:#113a34;color:white}
+.barra,main{max-width:1160px;margin:auto;padding:0 34px}
+.barra,.marca,.titulo,nav,article,.perfil{display:flex;align-items:center;gap:18px}
+.barra{min-height:82px}
+.marca{font-size:25px;font-weight:750;letter-spacing:-1px;gap:10px}
+.marca svg{width:38px}
+.divisa{padding-left:20px;border-left:1px solid #ffffff40;color:#d1e2dc;font-size:15px}
+#rede{margin-left:auto;font-size:13px}
+#rede:before{content:"";display:inline-block;background:#ffc28a;border-radius:50%;width:8px;height:8px;margin-right:8px}
+#rede.online:before{background:#adf385}
+#som,.principal{font-size:14px;font-weight:600;border-radius:10px;padding:10px 16px}
+#som{border:1px solid #ffffff55}
+#som:hover,#som[aria-pressed=true]{background:#285049}
+.titulo{justify-content:space-between;margin:48px 0 26px}
+.legenda{font-size:11px;letter-spacing:1.55px;font-weight:700;color:#54726c}
+h1,h2,p{margin:0}
+h1{font-size:clamp(30px,4vw,40px);letter-spacing:-1.5px}
+h2{font-size:21px;letter-spacing:-.5px}
+p{color:#61766f;font-size:15px;margin-top:5px}
+.grade{display:grid;grid-template-columns:minmax(0,1fr) 334px;gap:26px;align-items:start;padding-bottom:44px}
+.grade.ampla{grid-template-columns:1fr}
+.caixa,aside{border:1px solid #d9e2dd;background:white;border-radius:20px;overflow:hidden;box-shadow:0 4px 10px #143c3105}
+nav,footer,article{padding:0 26px}
+nav{border-bottom:1px solid #e3ebe6;gap:26px}
+nav button{height:68px;padding:0;border-bottom:3px solid transparent;color:#6b7e79;font-weight:600}
+nav button[aria-pressed=true]{color:#146054;border-color:#146054}
+#total,#quantos{font-size:13px;background:#e4f1eb;padding:2px 8px;border-radius:10px;margin-left:4px}
+#lista{min-height:338px}
+.vazio{text-align:center;padding:78px 16px 40px}
+.vazio svg{width:94px;margin-bottom:13px}
+footer{font-size:13px;color:#59736b;border-top:1px solid #e3ebe6;padding-block:16px;white-space:pre-wrap}
+article{padding-block:21px;gap:15px}
+article+article{border-top:1px solid #e3ebe6}
+.senha{background:#ecf2ef;border-radius:10px;padding:12px;font-size:14px;white-space:nowrap}
+.nome{margin-right:auto;overflow-wrap:anywhere}
+.nome span{display:block;font-size:13px;color:#5e756f}
+.principal{background:#146054;color:white}
+.atendendo .principal{background:#d6f5bc;color:#164c41}
+.principal:hover{filter:brightness(1.12)}
+.atendendo .nome span{color:#116857;font-weight:600}
+#aviso{padding:10px;color:#993f1e}
+aside{background:#e5efe9;padding:25px}
+iframe{width:100%;height:246px;border:0;border-radius:14px;display:block;margin:22px 0 20px}
+.aluno{background:white}
+.aluno main{max-width:520px;padding:19px}
+label{display:block;font-size:13px;color:#59736b;font-weight:600;margin-bottom:6px}
+select{border:1px solid #cedcd5;padding:9px;border-radius:8px;width:100%}
+.perfil{font-size:14px;justify-content:space-between;margin-top:18px;gap:3px}
+#statusLogin{color:#55726a}
+@media(max-width:880px){
+ .grade{grid-template-columns:1fr}
+ aside{order:-1}
+ .titulo{margin:24px 0}
+ .barra,main{padding:0 16px}
+ .divisa{display:none}
+}
+@media(max-width:520px){
+ .barra{gap:10px}.marca{font-size:20px}.marca svg{width:28px}
+ #som,#rede,.titulo a{font-size:12px}#som{padding:8px}
+ .titulo{flex-wrap:wrap;gap:4px}
+ article{padding:16px 12px;gap:8px;flex-wrap:wrap}
+ .senha,.principal{font-size:13px;padding:10px}
+}
+
+#filtros:not([hidden]){display:flex;gap:12px;padding:18px 24px;background:#f7faf8}
+#buscar,#situacao{border:1px solid #c7d9d0;border-radius:10px;background:white;padding:10px 14px;font:inherit;color:inherit;min-width:0}
+#buscar{flex:1}
+#situacao{width:auto}
+.avatar{border-radius:50%;color:#175447;background:#e6f2ed;display:grid;place-items:center;font-size:14px;height:42px;min-width:42px;position:relative}
+.avatar::after{content:"";background:#299564;border:2px solid white;border-radius:50%;width:10px;height:10px;position:absolute;bottom:-1px;right:0}
+.alunoon.aguardando .nome span{color:#996115;font-weight:600}
+#quantos{background:#daf4da;color:#145c41}
+@media(max-width:600px){nav{padding:0 12px;gap:12px;font-size:13px;justify-content:space-between}#filtros:not([hidden]){flex-direction:column;padding:14px}#total,#quantos{padding:2px 5px;margin:0}}
+
+@media(max-width:420px){.divisa{display:none}.marca{font-size:17px;gap:5px}.barra{padding:0 10px;gap:6px}#som{padding:7px}#rede{font-size:11px}}

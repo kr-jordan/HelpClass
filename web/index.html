@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HelpClass · Painel do instrutor</title>
+  <link rel="stylesheet" href="/estilo.css">
+  <script defer src="/painel.js"></script>
+</head>
+<body>
+  <header><div class="barra">
+    <div class="marca"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="13" fill="#adf385"/><path d="M12 25h16m-14-3v-4a6 6 0 0 1 12 0v4m-6-10v-2m-2 19h4" stroke="#133b36" stroke-width="2.5" stroke-linecap="round" fill="none"/></svg>HelpClass</div>
+    <span class="divisa">Painel do instrutor</span>
+    <div id="rede" role="status">Conectando…</div>
+    <button id="som" aria-pressed="false">Ativar som</button>
+  </div></header>
+  <main>
+    <div class="titulo"><div><div class="legenda">LABORATÓRIO · INSTRUTOR</div>
+      <h1>Atendimentos</h1></div>
+      <a id="modo" href="/painel">Ocultar simulador</a>
+    </div>
+    <div class="grade">
+      <section class="caixa">
+        <nav>
+          <button id="fila" aria-pressed="true">Fila <span id="total">0</span></button>
+          <button id="online" aria-pressed="false">Conectados <span id="quantos">0</span></button>
+          <button id="historico" aria-pressed="false">Histórico</button>
+        </nav>
+        <div id="filtros" hidden>
+          <input type="search" id="buscar" aria-label="Buscar aluno" placeholder="Buscar aluno pelo nome">
+          <select id="situacao" aria-label="Filtrar por situação">
+            <option value="">Todos</option>
+            <option value="livre">Sem chamado</option>
+            <option value="aguardando">Na fila</option>
+            <option value="atendendo">Em atendimento</option>
+          </select>
+        </div>
+        <p id="aviso" role="alert" hidden></p>
+        <div id="lista"></div>
+        <footer id="rodape">Aguardando conexão…</footer>
+      </section>
+      <aside id="simulador">
+        <h2>Visão do aluno</h2>
+        <p>Escolha um aluno fictício e clique no botão de ajuda para testar a fila.</p>
+        <iframe title="Simulador do portal do aluno"></iframe>
+        <a href="/aluno" target="_blank" rel="noopener">Abrir aluno em outra aba ↗</a>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
