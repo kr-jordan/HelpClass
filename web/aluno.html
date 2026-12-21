@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HelpClass · Portal de teste</title>
+  <link rel="stylesheet" href="/estilo.css">
+  <script defer src="/simulador.js"></script>
+</head>
+<body class="aluno">
+  <main>
+    <label for="pessoa">Simular login</label>
+    <select id="pessoa">
+      <option value="gabriel">Gabriel Silva</option>
+      <option value="ana">Ana Costa</option>
+      <option value="outro">Gabriel Rocha</option>
+      <option value="">Sair do portal</option>
+    </select>
+    <header class="perfil" style="background:white;color:inherit">
+      <span class="ms-1 fw-bolder d-none d-sm-inline-block text-nome" style="font-weight:700">
+        Aluno Teste
+        <div class="row" hidden><span>Contrato: 0000000</span></div>
+      </span>
+      <span id="statusLogin"></span>
+    </header>
+  </main>
+</body>
+</html>
